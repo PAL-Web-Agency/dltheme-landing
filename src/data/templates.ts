@@ -46,6 +46,13 @@ export const templates: Template[] = [
     demo: 'https://dalieuthuhien.vn/',
   },
   {
+    slug: 'thiet-ke-noi-that',
+    name: 'DLTheme Interior',
+    industry: 'Thiết kế, thi công nội thất',
+    category: 'dich-vu',
+    color: '#a5502d',
+  },
+  {
     slug: 'hotel-da-lat',
     name: 'Thông Reo Hotel',
     industry: 'Khách sạn, homestay, resort nghỉ dưỡng',
