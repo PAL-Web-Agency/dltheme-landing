@@ -1,7 +1,7 @@
 // Danh sách mẫu giao diện. Thêm mẫu mới: thêm 1 object vào đây,
 // rồi chạy `npm run shots -- <slug>` để tạo ảnh xem trước.
 
-export const DEMO_BASE = 'https://pal-web-agency.github.io/html-templates';
+export const DEMO_BASE = 'http://demo.palwebagency.com';
 
 export type Category = 'du-lich' | 'lam-dep' | 'an-uong' | 'dich-vu' | 'ban-hang' | 'the-thao';
 
