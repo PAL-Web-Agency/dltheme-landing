@@ -33,7 +33,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={businessJsonLd} />
       <PageHero eyebrow="Liên hệ" title="Kể PAL nghe bạn cần website gì">
-        Điền form bên dưới, gọi điện hoặc nhắn Zalo — PAL tư vấn và báo giá cụ thể. Nhận làm cho khách ở Đắk Lắk và các tỉnh.
+        Điền form bên dưới, gọi điện hoặc nhắn Zalo — PAL tư vấn và báo giá cụ thể.
       </PageHero>
 
       <section data-track-area="contact" className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:py-20">

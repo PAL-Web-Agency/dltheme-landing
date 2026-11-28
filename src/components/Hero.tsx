@@ -12,13 +12,12 @@ export function Hero() {
     <section data-track-area="hero" className="relative overflow-hidden border-b border-line bg-gradient-to-br from-paper-2/80 via-paper to-white">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:pt-20 lg:pb-24">
         <div className="lg:col-span-6">
-          <Eyebrow>Thiết kế website · Đắk Lắk</Eyebrow>
+          <Eyebrow>Thiết kế website</Eyebrow>
           <h1 className="mt-4 text-[2.3rem] leading-[1.15] font-semibold tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]">
-            Website chuyên nghiệp cho <span className="text-accent">cửa hàng</span> và <span className="text-accent">doanh nghiệp</span> của bạn
+            Thiết kế website chuyên nghiệp cho <span className="text-accent">cửa hàng</span> và <span className="text-accent">doanh nghiệp</span>
           </h1>
           <p className="mt-6 max-w-xl text-[1.05rem] leading-relaxed text-ink-2">
-            PAL Web Agency thiết kế website giới thiệu, bán hàng và đặt lịch cho khách sạn, nhà hàng, spa, cửa hàng và công ty dịch vụ. Chọn
-            mẫu có sẵn để lên web nhanh, hoặc làm mới theo yêu cầu riêng.
+            PAL Web Agency thiết kế website giới thiệu, bán hàng và đặt lịch cho khách sạn, nhà hàng, spa, cửa hàng và công ty dịch vụ. Chọn mẫu có sẵn để lên web nhanh, hoặc làm mới theo yêu cầu riêng.
           </p>
           <ul className="mt-6 space-y-2">
             {points.map((p) => (

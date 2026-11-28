@@ -13,7 +13,7 @@ export function Footer() {
             <Logo light />
           </a>
           <p className="mt-5 max-w-sm text-sm leading-relaxed">
-            Thiết kế website giới thiệu, bán hàng và đặt lịch cho cửa hàng, công ty tại Đắk Lắk và khắp các tỉnh.
+            Thiết kế website giới thiệu, bán hàng và đặt lịch cho cửa hàng, khách sạn, nhà hàng và doanh nghiệp.
           </p>
           <div className="mt-6 flex gap-3">
             <a
@@ -73,7 +73,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-6xl px-4 py-6 text-xs sm:px-6">© 2026 PAL Web Agency · Thiết kế website tại Đắk Lắk</p>
+        <p className="mx-auto max-w-6xl px-4 py-6 text-xs sm:px-6">© 2026 PAL Web Agency · Thiết kế website</p>
       </div>
     </footer>
   );
