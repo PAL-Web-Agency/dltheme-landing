@@ -1,22 +1,31 @@
 export const site = {
   name: 'PAL Web Agency',
-  tagline: 'Thiết kế website tại Đắk Lắk',
+  tagline: 'Thiết kế website',
   /** Tiêu đề trang chủ (thẻ <title>), nên dưới ~60 ký tự để Google không cắt */
-  title: 'PAL Web Agency — Thiết kế website tại Đắk Lắk',
+  title: 'Thiết kế website chuyên nghiệp | PAL Web Agency',
   /** Mô tả SEO, nên khoảng 140–160 ký tự */
   description:
-    'PAL Web Agency nhận thiết kế website giới thiệu, bán hàng, đặt lịch cho khách sạn, nhà hàng, spa, cửa hàng tại Đắk Lắk. Có sẵn mẫu theo ngành, xem demo trước khi làm.',
+    'PAL Web Agency thiết kế website giới thiệu, bán hàng, đặt lịch cho khách sạn, nhà hàng, spa, cửa hàng, doanh nghiệp. Có sẵn mẫu theo ngành, xem demo trước khi làm.',
   keywords: [
-    'thiết kế website Đắk Lắk',
-    'làm website Đắk Lắk',
-    'thiết kế website Buôn Ma Thuột',
-    'thiết kế website Ea Drăng',
+    'thiết kế website',
+    'thiết kế website chuyên nghiệp',
+    'thiết kế website trọn gói',
+    'làm website',
     'PAL Web Agency',
     'mẫu website theo ngành',
     'thiết kế website khách sạn',
     'thiết kế website nhà hàng',
     'thiết kế website spa',
     'website bán hàng',
+    'thiết kế website toàn quốc',
+    'làm website toàn quốc',
+    'thiết kế website Đắk Lắk',
+    'thiết kế web Đắk Lắk',
+    'thiết kế website Đăk Lăk',
+    'làm website Đắk Lắk',
+    'công ty thiết kế website Đắk Lắk',
+    'thiết kế website Buôn Ma Thuột',
+    'thiết kế website Ea Drăng',
   ],
   phone: '0589888579',
   phoneDisplay: '0589 888 579',
@@ -46,7 +55,7 @@ export const site = {
   /** Google Tag Manager — dùng cho Facebook Pixel, Google Ads… sau này. Để '' trong code → tắt */
   gtmId: process.env.NEXT_PUBLIC_GTM_ID || '',
   /** Ngày cập nhật nội dung gần nhất (dùng cho sitemap). Đổi khi thêm mẫu mới. */
-  updated: '2026-11-27',
+  updated: '2026-11-28',
   // Vercel tự cấp VERCEL_PROJECT_PRODUCTION_URL. Khi có tên miền riêng,
   // đặt NEXT_PUBLIC_SITE_URL=https://tenmien.vn trong Vercel > Settings > Environment Variables.
   url: (

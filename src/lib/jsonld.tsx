@@ -13,11 +13,13 @@ export const businessJsonLd = {
       name: site.name,
       description: site.description,
       url: site.url,
-      logo: `${site.url}/icon.svg`,
+      // Google cần logo dạng ảnh raster, vuông, tối thiểu 112×112
+      logo: { '@type': 'ImageObject', url: `${site.url}/icon-512.png`, width: 512, height: 512 },
       image: `${site.url}/opengraph-image.png`,
       telephone: tel,
       email: site.email,
       sameAs: [site.facebook, site.zalo],
+      hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.addressDisplay)}`,
       priceRange: '$$',
       knowsLanguage: 'vi',
       address: {
@@ -28,7 +30,6 @@ export const businessJsonLd = {
         addressCountry: 'VN',
       },
       areaServed: [
-        { '@type': 'AdministrativeArea', name: site.area },
         { '@type': 'Country', name: 'Việt Nam' },
       ],
       contactPoint: {

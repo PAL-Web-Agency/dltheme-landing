@@ -10,7 +10,7 @@ import { JsonLd } from '@/lib/jsonld';
 export const metadata: Metadata = {
   title: 'Giới thiệu',
   description:
-    'PAL Web Agency là đơn vị thiết kế website tại Ea Drăng, Đắk Lắk. Làm website giới thiệu, bán hàng, đặt lịch cho cửa hàng và doanh nghiệp nhỏ, báo giá rõ ràng.',
+    'PAL Web Agency thiết kế website giới thiệu, bán hàng, đặt lịch cho cửa hàng và doanh nghiệp. Có sẵn mẫu theo ngành, báo giá rõ ràng.',
   alternates: { canonical: '/gioi-thieu' },
   openGraph: { url: '/gioi-thieu' },
 };
@@ -19,7 +19,7 @@ const values = [
   { title: 'Nói dễ hiểu', text: 'Không dùng thuật ngữ khó. Bạn biết rõ mình nhận được gì, mất bao lâu, chi phí bao nhiêu.' },
   { title: 'Xem trước rồi mới làm', text: 'Mọi mẫu đều có demo chạy thật, bản nháp gửi link để bạn xem trên điện thoại của mình.' },
   { title: 'Vừa đủ cho nhu cầu', text: 'Cửa hàng nhỏ không cần website phức tạp. PAL tư vấn đúng thứ bạn cần, không bán thêm thứ thừa.' },
-  { title: 'Ở gần, hỗ trợ lâu dài', text: 'PAL ở Ea Drăng, Đắk Lắk — gặp trực tiếp được. Sau bàn giao vẫn liên hệ được khi bạn cần sửa nội dung.' },
+  { title: 'Hỗ trợ lâu dài', text: 'Trao đổi qua Zalo, điện thoại, email. Sau bàn giao vẫn liên hệ được khi bạn cần sửa nội dung.' },
 ];
 
 const included = [
@@ -49,7 +49,7 @@ const faqs = [
     a: 'Được. Màu, font chữ, logo, hình ảnh đổi theo thương hiệu; bớt hoặc thêm mục trên trang cũng được.',
   },
   {
-    q: 'Mình không ở Đắk Lắk thì có làm được không?',
+    q: 'Mình ở xa thì có làm được không?',
     a: 'Được. Mọi việc trao đổi qua điện thoại, Zalo, email; bạn xem bản nháp qua link trên điện thoại.',
   },
   {
@@ -74,7 +74,7 @@ export default function AboutPage() {
     <>
       <JsonLd data={faqJsonLd} />
       <PageHero eyebrow="Giới thiệu" title="PAL Web Agency — làm website cho người kinh doanh thật">
-        PAL là đơn vị thiết kế website tại Ea Drăng, Đắk Lắk. Khách hàng của PAL là các cửa hàng, quán ăn, spa, khách sạn, công ty dịch vụ —
+        PAL là đơn vị thiết kế website. Khách hàng của PAL là các cửa hàng, quán ăn, spa, khách sạn, công ty dịch vụ —
         những người cần một website gọn gàng, dễ dùng để khách tìm thấy và liên hệ.
       </PageHero>
 
