@@ -96,8 +96,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'solar-energy',
-    name: 'Năng lượng xanh',
-    industry: 'Điện mặt trời, năng lượng tái tạo',
+    name: 'Tấm Nắng Solar',
+    industry: 'Điện mặt trời áp mái, năng lượng tái tạo',
     category: 'dich-vu',
     color: '#1e8a3c',
   },
