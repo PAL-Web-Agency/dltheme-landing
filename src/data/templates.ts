@@ -152,8 +152,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'pickleball',
-    name: 'DLTheme Pickleball',
-    industry: 'Câu lạc bộ thể thao, sân tập, lớp học',
+    name: 'Dink Ban Mê Pickleball',
+    industry: 'Sân pickleball, lớp học, giải đấu',
     category: 'the-thao',
     color: '#c99a55',
   },
