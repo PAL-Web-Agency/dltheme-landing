@@ -124,8 +124,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'ban-mat-ong',
-    name: 'Mật ong Đắk Lắk',
-    industry: 'Cửa hàng bán sản phẩm',
+    name: 'Ong Rẫy',
+    industry: 'Cửa hàng mật ong, nông sản, đặc sản',
     category: 'ban-hang',
     color: '#e8960c',
   },
