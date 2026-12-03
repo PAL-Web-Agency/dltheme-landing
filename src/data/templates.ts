@@ -103,7 +103,7 @@ export const templates: Template[] = [
   },
   {
     slug: 'house-construction-services',
-    name: 'Nhà Vững',
+    name: 'An Cư Home',
     industry: 'Xây nhà trọn gói, sửa chữa, cải tạo nhà',
     category: 'dich-vu',
     color: '#e0662b',
