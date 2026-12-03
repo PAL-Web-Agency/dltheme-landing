@@ -131,8 +131,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'pet-care-services',
-    name: 'DLTheme Pet Care',
-    industry: 'Chăm sóc thú cưng, thú y, cửa hàng phụ kiện',
+    name: 'Lông Xù Pet House',
+    industry: 'Spa, khách sạn chó mèo, thú y, phụ kiện',
     category: 'dich-vu',
     color: '#1a9e93',
   },
