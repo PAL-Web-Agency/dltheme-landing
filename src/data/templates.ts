@@ -96,14 +96,14 @@ export const templates: Template[] = [
   },
   {
     slug: 'solar-energy',
-    name: 'Tấm Nắng Solar',
+    name: 'Điện Mặt Trời',
     industry: 'Điện mặt trời áp mái, năng lượng tái tạo',
     category: 'dich-vu',
     color: '#1e8a3c',
   },
   {
     slug: 'house-construction-services',
-    name: 'An Cư Home',
+    name: 'DL Building',
     industry: 'Xây nhà trọn gói, sửa chữa, cải tạo nhà',
     category: 'dich-vu',
     color: '#e0662b',
@@ -124,7 +124,7 @@ export const templates: Template[] = [
   },
   {
     slug: 'ban-mat-ong',
-    name: 'Ong Rẫy',
+    name: 'Mật Ong Đại Ngàn',
     industry: 'Cửa hàng mật ong, nông sản, đặc sản',
     category: 'ban-hang',
     color: '#e8960c',
@@ -138,14 +138,14 @@ export const templates: Template[] = [
   },
   {
     slug: 'clean-service',
-    name: 'Tinh Tươm Vệ Sinh',
+    name: 'Dịch Vụ Dọn Nhà',
     industry: 'Dọn nhà, tổng vệ sinh, văn phòng, giặt sofa',
     category: 'dich-vu',
     color: '#0e8fb3',
   },
   {
     slug: 'ship',
-    name: 'Kịp Chuyến Logistics',
+    name: 'Cao Nguyên Express',
     industry: 'Chành xe ghép hàng, kho bãi, chở nông sản',
     category: 'dich-vu',
     color: '#1b4d3e',
