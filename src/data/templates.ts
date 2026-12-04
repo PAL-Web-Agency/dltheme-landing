@@ -165,6 +165,13 @@ export const templates: Template[] = [
     color: '#ff6a3d',
   },
   {
+    slug: 'dentistry',
+    name: 'DL Dentistry',
+    industry: 'Nha khoa gia đình & thẩm mỹ, đặt lịch khám online',
+    category: 'lam-dep',
+    color: '#5b4fe0',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
