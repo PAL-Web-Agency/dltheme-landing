@@ -55,7 +55,7 @@ export const site = {
   /** Google Tag Manager — dùng cho Facebook Pixel, Google Ads… sau này. Để '' trong code → tắt */
   gtmId: process.env.NEXT_PUBLIC_GTM_ID || '',
   /** Ngày cập nhật nội dung gần nhất (dùng cho sitemap). Đổi khi thêm mẫu mới. */
-  updated: '2026-12-03',
+  updated: '2026-12-04',
   // Vercel tự cấp VERCEL_PROJECT_PRODUCTION_URL. Khi có tên miền riêng,
   // đặt NEXT_PUBLIC_SITE_URL=https://tenmien.vn trong Vercel > Settings > Environment Variables.
   url: (
