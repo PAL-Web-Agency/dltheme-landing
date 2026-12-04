@@ -158,6 +158,13 @@ export const templates: Template[] = [
     color: '#c99a55',
   },
   {
+    slug: 'painting',
+    name: 'DL Painting',
+    industry: 'Sơn nhà, phối màu, cửa hàng sơn có sơn thử online',
+    category: 'dich-vu',
+    color: '#ff6a3d',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
