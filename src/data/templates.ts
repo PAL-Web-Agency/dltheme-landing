@@ -138,8 +138,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'clean-service',
-    name: 'Vệ sinh chuyên nghiệp',
-    industry: 'Dịch vụ vệ sinh nhà, văn phòng',
+    name: 'Tinh Tươm Vệ Sinh',
+    industry: 'Dọn nhà, tổng vệ sinh, văn phòng, giặt sofa',
     category: 'dich-vu',
     color: '#0e8fb3',
   },
