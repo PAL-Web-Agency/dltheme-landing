@@ -145,8 +145,8 @@ export const templates: Template[] = [
   },
   {
     slug: 'ship',
-    name: 'DLTheme Logistics',
-    industry: 'Vận chuyển, kho bãi',
+    name: 'Kịp Chuyến Logistics',
+    industry: 'Chành xe ghép hàng, kho bãi, chở nông sản',
     category: 'dich-vu',
     color: '#1b4d3e',
   },
