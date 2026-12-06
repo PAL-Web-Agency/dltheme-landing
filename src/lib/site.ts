@@ -29,6 +29,9 @@ export const site = {
   ],
   phone: '0589888579',
   phoneDisplay: '0589 888 579',
+  /** Hotline thứ hai */
+  phone2: '0397111570',
+  phone2Display: '039 711 1570',
   email: 'palwebagency@gmail.com',
   zalo: 'https://zalo.me/0589888579',
   facebook: 'https://www.facebook.com/palwebagency',
