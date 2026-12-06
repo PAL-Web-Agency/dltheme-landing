@@ -64,6 +64,12 @@ export function Footer() {
               </a>
             </li>
             <li className="flex gap-3">
+              <PhoneIcon className="mt-0.5 shrink-0 text-gold" />
+              <a href={`tel:${site.phone2}`} className="hover:text-gold">
+                {site.phone2Display}
+              </a>
+            </li>
+            <li className="flex gap-3">
               <MailIcon className="mt-0.5 shrink-0 text-gold" />
               <a href={`mailto:${site.email}`} className="break-all hover:text-gold">
                 {site.email}

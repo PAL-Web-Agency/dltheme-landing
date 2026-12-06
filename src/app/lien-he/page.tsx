@@ -17,6 +17,7 @@ const mapQuery = encodeURIComponent(site.addressDisplay);
 export default function ContactPage() {
   const rows = [
     { icon: PhoneIcon, label: 'Điện thoại', value: site.phoneDisplay, href: `tel:${site.phone}` },
+    { icon: PhoneIcon, label: 'Hotline', value: site.phone2Display, href: `tel:${site.phone2}` },
     { icon: ZaloIcon, label: 'Zalo', value: site.phoneDisplay, href: site.zalo, external: true },
     { icon: FacebookIcon, label: 'Facebook', value: 'fb.com/palwebagency', href: site.facebook, external: true },
     { icon: MailIcon, label: 'Email', value: site.email, href: `mailto:${site.email}` },
