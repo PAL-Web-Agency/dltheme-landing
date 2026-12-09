@@ -2,15 +2,15 @@ import type { Metadata } from 'next';
 import { ContactForm } from '@/components/ContactForm';
 import { FacebookIcon, MailIcon, PhoneIcon, PinIcon, ZaloIcon } from '@/components/icons';
 import { PageHero } from '@/components/ui';
+import { pageMeta } from '@/lib/seo';
 import { site } from '@/lib/site';
 import { businessJsonLd, JsonLd } from '@/lib/jsonld';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Liên hệ',
   description: `Liên hệ PAL Web Agency để được tư vấn làm website: gọi ${site.phoneDisplay}, nhắn Zalo hoặc đến ${site.addressDisplay}.`,
-  alternates: { canonical: '/lien-he' },
-  openGraph: { url: '/lien-he' },
-};
+  path: '/lien-he',
+});
 
 const mapQuery = encodeURIComponent(site.addressDisplay);
 
