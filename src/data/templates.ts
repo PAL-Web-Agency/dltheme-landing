@@ -1,5 +1,5 @@
 // Danh sách mẫu giao diện. Thêm mẫu mới: thêm 1 object vào đây,
-// rồi chạy `npm run shots -- <slug>` để tạo ảnh xem trước.
+// rồi chạy `pnpm shots <slug>` để tạo ảnh xem trước.
 
 export const DEMO_BASE = 'http://demo.palwebagency.com';
 

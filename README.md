@@ -7,8 +7,8 @@ Các trang: `/` (Trang chủ), `/gioi-thieu`, `/mau-giao-dien`, `/lien-he`.
 ## Chạy ở máy
 
 ```bash
-npm install
-npm run dev        # http://localhost:3000
+pnpm install
+pnpm dev            # http://localhost:3009
 ```
 
 ## Sửa nội dung
@@ -36,9 +36,9 @@ Chưa đặt biến này thì form vẫn dùng được: nút "Gửi qua email" 
 
 1. Đưa mẫu lên repo `html-templates` (GitHub Pages).
 2. Thêm 1 object vào `src/data/templates.ts` (slug = tên thư mục, `category` chọn 1 trong các nhóm ngành ở đầu file).
-3. Chụp ảnh xem trước: `npm run shots -- <slug>` (cần Google Chrome).
-   Mẫu chưa đẩy lên GitHub Pages: chạy `python -m http.server 8765` trong thư mục html-templates rồi `SRC=http://localhost:8765 npm run shots -- <slug>`.
-   Nếu ảnh chụp đúng lúc slider đang chuyển, chạy lại với `WAIT=1200 npm run shots -- <slug>`.
+3. Chụp ảnh xem trước: `pnpm shots <slug>` (cần Google Chrome).
+   Mẫu chưa đẩy lên GitHub Pages: chạy `python -m http.server 8765` trong thư mục html-templates rồi `SRC=http://localhost:8765 pnpm shots <slug>`.
+   Nếu ảnh chụp đúng lúc slider đang chuyển, chạy lại với `WAIT=1200 pnpm shots <slug>`.
 4. Đổi `updated` trong `src/lib/site.ts` thành ngày hôm nay (để sitemap báo Google có nội dung mới).
 
 ## Deploy lên Vercel
