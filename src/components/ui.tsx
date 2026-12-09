@@ -34,31 +34,57 @@ export function SectionHead({
   );
 }
 
-/** Đầu trang con: tiêu đề + mô tả trên nền kem */
-export function PageHero({ eyebrow, title, children }: { eyebrow: string; title: string; children?: React.ReactNode }) {
+/** Đầu trang con: tiêu đề + mô tả trên nền kem. `aside`: hình minh hoạ bên phải (màn lớn) */
+export function PageHero({
+  eyebrow,
+  title,
+  children,
+  aside,
+}: {
+  eyebrow: string;
+  title: string;
+  children?: React.ReactNode;
+  aside?: React.ReactNode;
+}) {
+  const text = (
+    <>
+      <Eyebrow>{eyebrow}</Eyebrow>
+      <h1 className="mt-3 max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl">{title}</h1>
+      {children && <div className="mt-5 max-w-2xl text-[1.05rem] leading-relaxed text-ink-2">{children}</div>}
+    </>
+  );
   return (
-    <section className="border-b border-line bg-gradient-to-br from-paper-2/70 via-paper to-paper">
+    <section className="overflow-hidden border-b border-line bg-gradient-to-br from-paper-2/70 via-paper to-paper">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:py-20">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h1 className="mt-3 max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl">{title}</h1>
-        {children && <div className="mt-5 max-w-2xl text-[1.05rem] leading-relaxed text-ink-2">{children}</div>}
+        {aside ? (
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">{text}</div>
+            <div className="hidden lg:col-span-5 lg:block">{aside}</div>
+          </div>
+        ) : (
+          text
+        )}
       </div>
     </section>
   );
 }
 
 /** Dải kêu gọi liên hệ ở cuối trang */
-export function CtaBand() {
+export function CtaBand({
+  title = 'Bạn đang cần một website cho cửa hàng, công ty?',
+  text = 'Kể PAL nghe bạn kinh doanh gì — mình gợi ý mẫu phù hợp và báo giá rõ ràng trước khi bắt tay vào làm.',
+}: {
+  title?: string;
+  text?: string;
+} = {}) {
   return (
     <section data-track-area="cta" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:pb-28">
       <div className="relative overflow-hidden rounded-3xl bg-accent px-6 py-12 text-white sm:px-12 lg:flex lg:items-center lg:justify-between lg:gap-10">
         <div className="pointer-events-none absolute -top-24 -right-24 size-72 rounded-full bg-white/10" aria-hidden />
         <div className="pointer-events-none absolute -bottom-32 left-1/3 size-64 rounded-full bg-white/5" aria-hidden />
         <div className="relative max-w-xl">
-          <h2 className="text-2xl leading-snug font-semibold sm:text-3xl">Bạn đang cần một website cho cửa hàng, công ty?</h2>
-          <p className="mt-3 text-white/85">
-            Kể PAL nghe bạn kinh doanh gì — mình gợi ý mẫu phù hợp và báo giá rõ ràng trước khi bắt tay vào làm.
-          </p>
+          <h2 className="text-2xl leading-snug font-semibold sm:text-3xl">{title}</h2>
+          <p className="mt-3 text-white/85">{text}</p>
         </div>
         <div className="relative mt-8 flex flex-wrap gap-3 lg:mt-0 lg:shrink-0">
           <Link
