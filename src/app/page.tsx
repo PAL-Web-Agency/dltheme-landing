@@ -80,7 +80,7 @@ export default function Home() {
               Mỗi mẫu đều có bản demo chạy thật. Khi làm, chữ, màu sắc, logo và hình ảnh sẽ được thay theo thương hiệu của bạn.
             </SectionHead>
             <Link href="/mau-giao-dien" className={`${btn.outline} shrink-0`}>
-              Xem tất cả {templates.length} mẫu <ArrowRight width={16} height={16} />
+              Xem các mẫu giao diện tại đây <ArrowRight width={16} height={16} />
             </Link>
           </div>
           <TemplateGrid list={featured} />

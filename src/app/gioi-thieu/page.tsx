@@ -4,16 +4,16 @@ import { BrowserFrame, PhoneFrame } from '@/components/Frames';
 import { CheckIcon } from '@/components/icons';
 import { btn, CtaBand, PageHero, SectionHead } from '@/components/ui';
 import { templates } from '@/data/templates';
+import { pageMeta } from '@/lib/seo';
 import { site } from '@/lib/site';
 import { JsonLd } from '@/lib/jsonld';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Giới thiệu',
   description:
     'PAL Web Agency thiết kế website giới thiệu, bán hàng, đặt lịch cho cửa hàng và doanh nghiệp. Có sẵn mẫu theo ngành, báo giá rõ ràng.',
-  alternates: { canonical: '/gioi-thieu' },
-  openGraph: { url: '/gioi-thieu' },
-};
+  path: '/gioi-thieu',
+});
 
 const values = [
   { title: 'Nói dễ hiểu', text: 'Không dùng thuật ngữ khó. Bạn biết rõ mình nhận được gì, mất bao lâu, chi phí bao nhiêu.' },

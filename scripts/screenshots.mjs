@@ -1,8 +1,8 @@
 // Chụp ảnh desktop + mobile của các mẫu đã deploy trên GitHub Pages,
 // rồi nén thành WebP vào public/templates/.
-// Chạy: npm run shots            (tất cả mẫu)
-//       npm run shots -- spa coffee   (chỉ vài mẫu)
-//       SRC=http://localhost:8000 npm run shots -- spa   (chụp từ thư mục html-templates đang chạy ở máy)
+// Chạy: pnpm shots              (tất cả mẫu)
+//       pnpm shots spa coffee   (chỉ vài mẫu)
+//       SRC=http://localhost:8000 pnpm shots spa   (chụp từ thư mục html-templates đang chạy ở máy)
 // Cần Google Chrome cài sẵn; đổi CHROME_PATH nếu đường dẫn khác.
 import puppeteer from 'puppeteer-core';
 import sharp from 'sharp';

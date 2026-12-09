@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { templates } from '@/data/templates';
 import { site } from '@/lib/site';
 import { BrowserFrame, PhoneFrame } from './Frames';
 import { ArrowRight, CheckIcon, ZaloIcon } from './icons';
@@ -31,7 +30,7 @@ export function Hero() {
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link href="/mau-giao-dien" className={btn.primary}>
-              Xem {templates.length} mẫu giao diện <ArrowRight width={16} height={16} />
+              Xem tất cả mẫu giao diện <ArrowRight width={16} height={16} />
             </Link>
             <a href={site.zalo} target="_blank" rel="noopener" className={btn.outline}>
               <ZaloIcon className="text-accent" /> Tư vấn qua Zalo
