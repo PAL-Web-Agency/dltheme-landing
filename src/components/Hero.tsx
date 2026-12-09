@@ -4,7 +4,13 @@ import { BrowserFrame, PhoneFrame } from './Frames';
 import { ArrowRight, CheckIcon, ZaloIcon } from './icons';
 import { btn, Eyebrow } from './ui';
 
-const points = ['Xem demo chạy thật trước khi làm', 'Hiển thị đẹp trên điện thoại', 'Báo giá rõ, không phát sinh'];
+const points = [
+  'Tham khảo nhiều mẫu demo website theo ngành nghề.',
+  'Thiết kế giao diện riêng theo nhận diện thương hiệu.',
+  'Lập trình chức năng theo nhu cầu sử dụng thực tế.',
+  'Tối ưu hiển thị trên điện thoại, máy tính bảng và máy tính.',
+  'Trao đổi nhu cầu và báo giá trước khi triển khai.',
+];
 
 export function Hero() {
   return (
@@ -16,12 +22,17 @@ export function Hero() {
             Thiết kế website chuyên nghiệp cho <span className="text-accent">cửa hàng</span> và <span className="text-accent">doanh nghiệp</span>
           </h1>
           <p className="mt-6 max-w-xl text-[1.05rem] leading-relaxed text-ink-2">
-            PAL Web Agency thiết kế website giới thiệu, bán hàng và đặt lịch cho khách sạn, nhà hàng, spa, cửa hàng và công ty dịch vụ. Chọn mẫu có sẵn để lên web nhanh, hoặc làm mới theo yêu cầu riêng.
+            Bạn đang cần một website để giới thiệu công ty, bán sản phẩm hoặc quảng bá dịch vụ? PAL Web Agency nhận thiết kế website cho cửa
+            hàng và doanh nghiệp với giao diện phù hợp từng lĩnh vực, dễ sử dụng và hiển thị tốt trên điện thoại.
+          </p>
+          <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-ink-2">
+            Bạn có thể chọn một mẫu website có sẵn để tiết kiệm thời gian, hoặc trao đổi với PAL để thiết kế giao diện và lập trình chức năng
+            hoàn toàn theo nhu cầu riêng.
           </p>
           <ul className="mt-6 space-y-2">
             {points.map((p) => (
-              <li key={p} className="flex items-center gap-2.5 text-ink-2">
-                <span className="grid size-5 place-items-center rounded-full bg-accent-soft text-accent-ink">
+              <li key={p} className="flex items-start gap-2.5 text-ink-2">
+                <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-accent-soft text-accent-ink">
                   <CheckIcon width={13} height={13} strokeWidth={2.6} />
                 </span>
                 {p}
@@ -30,7 +41,7 @@ export function Hero() {
           </ul>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link href="/mau-giao-dien" className={btn.primary}>
-              Xem tất cả mẫu giao diện <ArrowRight width={16} height={16} />
+              Xem mẫu giao diện <ArrowRight width={16} height={16} />
             </Link>
             <a href={site.zalo} target="_blank" rel="noopener" className={btn.outline}>
               <ZaloIcon className="text-accent" /> Tư vấn qua Zalo

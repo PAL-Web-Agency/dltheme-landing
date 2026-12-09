@@ -69,13 +69,17 @@ export function PageHero({
   );
 }
 
-/** Dải kêu gọi liên hệ ở cuối trang */
+/** Dải kêu gọi liên hệ ở cuối trang. `children`: nội dung thêm dưới đoạn mô tả; `alwaysCall`: hiện nút Gọi ngay cả trên máy tính */
 export function CtaBand({
   title = 'Bạn đang cần một website cho cửa hàng, công ty?',
   text = 'Kể PAL nghe bạn kinh doanh gì — mình gợi ý mẫu phù hợp và báo giá rõ ràng trước khi bắt tay vào làm.',
+  children,
+  alwaysCall = false,
 }: {
   title?: string;
-  text?: string;
+  text?: React.ReactNode;
+  children?: React.ReactNode;
+  alwaysCall?: boolean;
 } = {}) {
   return (
     <section data-track-area="cta" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:pb-28">
@@ -84,7 +88,8 @@ export function CtaBand({
         <div className="pointer-events-none absolute -bottom-32 left-1/3 size-64 rounded-full bg-white/5" aria-hidden />
         <div className="relative max-w-xl">
           <h2 className="text-2xl leading-snug font-semibold sm:text-3xl">{title}</h2>
-          <p className="mt-3 text-white/85">{text}</p>
+          <div className="mt-3 text-white/85">{text}</div>
+          {children}
         </div>
         <div className="relative mt-8 flex flex-wrap gap-3 lg:mt-0 lg:shrink-0">
           <Link
@@ -103,7 +108,7 @@ export function CtaBand({
           </a>
           <a
             href={`tel:${site.phone}`}
-            className="inline-flex items-center gap-2 rounded-full border border-white/50 px-6 py-3 font-semibold text-white transition-colors hover:bg-white/10 sm:hidden"
+            className={`inline-flex items-center gap-2 rounded-full border border-white/50 px-6 py-3 font-semibold text-white transition-colors hover:bg-white/10 ${alwaysCall ? '' : 'sm:hidden'}`}
           >
             <PhoneIcon width={16} height={16} /> Gọi ngay
           </a>
