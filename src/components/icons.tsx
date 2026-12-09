@@ -152,3 +152,53 @@ export const ChatIcon = (p: P) => (
     <path d="M8 10h8M8 13h5" />
   </svg>
 );
+
+export const CupIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9Z" />
+    <path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5c0 1 1 1.5 1 2.5M12 3.5c0 1 1 1.5 1 2.5M4 21h14" />
+  </svg>
+);
+
+export const BedIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M3 6v13M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6" />
+    <circle cx="7" cy="11" r="2" />
+  </svg>
+);
+
+export const SparkleIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z" />
+    <path d="M19 16c.2 1.5 1 2.3 2.5 2.5-1.5.2-2.3 1-2.5 2.5-.2-1.5-1-2.3-2.5-2.5 1.5-.2 2.3-1 2.5-2.5Z" />
+  </svg>
+);
+
+export const MapIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6Z" />
+    <path d="M9 4v14M15 6v14" />
+  </svg>
+);
+
+export const PaletteIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.8-1.7H17a4 4 0 0 0 4-4c0-4.4-4-8.2-9-8.2Z" />
+    <circle cx="7.5" cy="11.5" r="1" />
+    <circle cx="10" cy="7.5" r="1" />
+    <circle cx="14.5" cy="7.5" r="1" />
+  </svg>
+);
+
+export const LayoutIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3.5" y="4" width="17" height="16" rx="2" />
+    <path d="M3.5 9h17M10 9v11" />
+  </svg>
+);
+
+export const CodeIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" />
+  </svg>
+);

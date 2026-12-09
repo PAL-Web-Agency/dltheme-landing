@@ -1,7 +1,24 @@
 import Link from 'next/link';
 import { Hero } from '@/components/Hero';
 import { TemplateGrid } from '@/components/TemplateGallery';
-import { BagIcon, BuildingIcon, CalendarIcon, DeviceIcon, RocketIcon, SearchIcon, ShieldIcon, ChatIcon, ArrowRight } from '@/components/icons';
+import {
+  ArrowRight,
+  BagIcon,
+  BedIcon,
+  BuildingIcon,
+  ChatIcon,
+  CheckIcon,
+  CodeIcon,
+  CupIcon,
+  DeviceIcon,
+  LayoutIcon,
+  MapIcon,
+  PaletteIcon,
+  RocketIcon,
+  SearchIcon,
+  ShieldIcon,
+  SparkleIcon,
+} from '@/components/icons';
 import { btn, CtaBand, SectionHead } from '@/components/ui';
 import { templates } from '@/data/templates';
 import { site } from '@/lib/site';
@@ -10,38 +27,119 @@ import { businessJsonLd, JsonLd } from '@/lib/jsonld';
 const services = [
   {
     icon: BuildingIcon,
-    title: 'Website giới thiệu',
-    text: 'Trang giới thiệu công ty, cửa hàng, dịch vụ: thông tin rõ ràng, bản đồ, nút gọi và nhắn Zalo ngay trên điện thoại.',
+    title: 'Thiết kế website giới thiệu doanh nghiệp',
+    text: [
+      'Website giúp công ty giới thiệu thông tin, lĩnh vực hoạt động, dịch vụ, dự án và thông tin liên hệ. Giao diện được xây dựng theo hình ảnh thương hiệu, giúp khách hàng dễ tìm hiểu về doanh nghiệp.',
+    ],
   },
   {
     icon: BagIcon,
-    title: 'Website bán hàng',
-    text: 'Danh mục sản phẩm, giỏ hàng, đặt hàng nhanh. Phù hợp cửa hàng nông sản, đặc sản, thời trang, đồ gia dụng.',
+    title: 'Thiết kế website bán hàng, thương mại điện tử',
+    text: [
+      'Website bán hàng giúp cửa hàng giới thiệu sản phẩm, phân loại danh mục, hiển thị giá và hỗ trợ khách đặt mua trực tuyến. Tùy nhu cầu, website có thể triển khai giỏ hàng, quản lý sản phẩm, đơn hàng và các chức năng hỗ trợ bán hàng.',
+      'Phù hợp với cửa hàng đặc sản, thực phẩm, nông sản, thời trang, mỹ phẩm, đồ gia dụng và nhiều ngành nghề khác.',
+    ],
   },
   {
-    icon: CalendarIcon,
-    title: 'Website đặt lịch, đặt phòng',
-    text: 'Khách tự chọn dịch vụ, ngày giờ hoặc phòng trống. Dành cho spa, salon, khách sạn, homestay, sân thể thao.',
+    icon: CupIcon,
+    title: 'Thiết kế website nhà hàng, quán ăn, quán cà phê',
+    text: [
+      'Website giúp nhà hàng giới thiệu không gian quán, thực đơn, món ăn, bảng giá, địa chỉ và thông tin liên hệ. Hình ảnh được bố trí để khách hàng dễ tham khảo trước khi đến quán.',
+      'Tùy vào mô hình kinh doanh, website có thể triển khai chức năng đặt bàn hoặc liên hệ trực tiếp với nhà hàng.',
+    ],
+  },
+  {
+    icon: BedIcon,
+    title: 'Thiết kế website khách sạn, resort, homestay',
+    text: [
+      'Website khách sạn và homestay tập trung giới thiệu phòng nghỉ, hình ảnh thực tế, tiện ích, dịch vụ và vị trí lưu trú. Website có thể tích hợp chức năng đặt phòng để khách thuận tiện xem thông tin từng loại phòng, tham khảo giá và gửi yêu cầu đặt phòng.',
+    ],
+  },
+  {
+    icon: SparkleIcon,
+    title: 'Thiết kế website spa, salon và dịch vụ làm đẹp',
+    text: [
+      'Website giúp giới thiệu dịch vụ, bảng giá, hình ảnh không gian, đội ngũ và thông tin tư vấn. Khách hàng có thể tham khảo các dịch vụ và liên hệ đặt lịch. PAL có thể triển khai chức năng đặt lịch để khách chủ động chọn dịch vụ và thời gian phù hợp.',
+    ],
+  },
+  {
+    icon: MapIcon,
+    title: 'Thiết kế website du lịch, công ty lữ hành',
+    text: [
+      'Website giúp giới thiệu tour, điểm đến, lịch trình và các dịch vụ du lịch. Cách trình bày tập trung vào hình ảnh và thông tin cần thiết để khách dễ tham khảo về lịch trình. Có thể bổ sung thêm chức năng đăng ký tour, gửi yêu cầu tư vấn hoặc đặt dịch vụ du lịch.',
+    ],
   },
   {
     icon: RocketIcon,
-    title: 'Landing page quảng cáo',
-    text: 'Một trang tập trung cho chiến dịch Facebook, Google Ads: giới thiệu ưu đãi và thu số điện thoại khách quan tâm.',
+    title: 'Thiết kế landing page',
+    text: [
+      'Landing page phù hợp khi bạn muốn giới thiệu một sản phẩm, dịch vụ hoặc chương trình cụ thể. Nội dung được sắp xếp tập trung, giúp khách nhanh chóng nắm được thông tin và thực hiện hành động như gọi điện, nhắn tin hoặc gửi yêu cầu tư vấn.',
+    ],
   },
 ];
 
+const customPoints = [
+  'Bố cục riêng, phong cách thiết kế khác biệt',
+  'Chức năng đặc thù theo cách doanh nghiệp vận hành',
+  'Bắt đầu từ ý tưởng của bạn, không bắt buộc chọn mẫu',
+  'Thống nhất phương án và chi phí trước khi thực hiện',
+];
+
 const reasons = [
-  { icon: DeviceIcon, title: 'Đẹp trên mọi màn hình', text: 'Phần lớn khách vào web bằng điện thoại — giao diện được làm cho điện thoại trước.' },
-  { icon: SearchIcon, title: 'Chuẩn SEO cơ bản', text: 'Tiêu đề, mô tả, sơ đồ trang, tốc độ tải được làm sẵn để Google dễ tìm thấy.' },
-  { icon: ShieldIcon, title: 'Bàn giao đầy đủ', text: 'Gắn tên miền, bật HTTPS, hướng dẫn sửa nội dung. Website là của bạn.' },
-  { icon: ChatIcon, title: 'Hỗ trợ sau bàn giao', text: 'Cần sửa chữ, thay ảnh, thêm mục — nhắn Zalo cho PAL.' },
+  {
+    icon: PaletteIcon,
+    title: 'Giao diện phù hợp với thương hiệu',
+    text: 'Logo, màu sắc, hình ảnh và nội dung được điều chỉnh theo nhận diện của cửa hàng hoặc doanh nghiệp.',
+  },
+  {
+    icon: LayoutIcon,
+    title: 'Có thể chọn mẫu hoặc thiết kế riêng',
+    text: 'Bạn có thể lựa chọn mẫu demo để triển khai nhanh hơn hoặc yêu cầu PAL thiết kế giao diện hoàn toàn mới theo ý tưởng riêng.',
+  },
+  {
+    icon: CodeIcon,
+    title: 'Lập trình chức năng theo nhu cầu',
+    text: 'Tùy vào mục đích sử dụng, website có thể được xây dựng thêm các chức năng phục vụ bán hàng, đặt lịch, đặt phòng, đặt bàn hoặc những nhu cầu riêng khác.',
+  },
+  {
+    icon: DeviceIcon,
+    title: 'Hiển thị tốt trên điện thoại',
+    text: 'Website được tối ưu giao diện trên nhiều kích thước màn hình để khách hàng thuận tiện xem thông tin và liên hệ.',
+  },
+  {
+    icon: SearchIcon,
+    title: 'Chú trọng các yếu tố SEO cơ bản',
+    text: 'PAL chú trọng các yếu tố nền tảng như tiêu đề trang, mô tả, cấu trúc nội dung và khả năng hiển thị trên thiết bị di động để hỗ trợ website thân thiện hơn với công cụ tìm kiếm.',
+  },
+  {
+    icon: ChatIcon,
+    title: 'Trao đổi chi phí trước khi triển khai',
+    text: 'PAL tư vấn loại website và các chức năng cần thiết, sau đó trao đổi chi phí để khách hàng chủ động lựa chọn phương án phù hợp.',
+  },
+  {
+    icon: ShieldIcon,
+    title: 'Bàn giao và hướng dẫn sử dụng',
+    text: 'Sau khi hoàn thiện, PAL hỗ trợ cấu hình tên miền, HTTPS và hướng dẫn khách hàng sử dụng, chỉnh sửa những nội dung cơ bản trên website.',
+  },
 ];
 
 const steps = [
-  { title: 'Trao đổi nhu cầu', text: 'Bạn kể về việc kinh doanh, PAL gợi ý loại website và mẫu phù hợp, báo giá trước.' },
-  { title: 'Chọn mẫu, gửi nội dung', text: 'Bạn chọn mẫu, gửi logo, hình ảnh, thông tin. Chưa có thì PAL hỗ trợ soạn.' },
-  { title: 'Làm và duyệt bản nháp', text: 'PAL chỉnh theo thương hiệu, gửi link xem thử trên điện thoại để bạn góp ý.' },
-  { title: 'Gắn tên miền, bàn giao', text: 'Website lên mạng với tên miền riêng, kèm hướng dẫn sử dụng.' },
+  {
+    title: 'Trao đổi nhu cầu',
+    text: 'Bạn chia sẻ lĩnh vực kinh doanh, mục đích làm website và những chức năng mong muốn. PAL tư vấn hướng triển khai phù hợp và báo giá.',
+  },
+  {
+    title: 'Chọn mẫu hoặc thống nhất thiết kế riêng',
+    text: 'Bạn có thể chọn một mẫu demo hiện có hoặc trao đổi ý tưởng để PAL xây dựng giao diện riêng. Sau đó, hai bên thống nhất phương án triển khai.',
+  },
+  {
+    title: 'Thiết kế và hoàn thiện website',
+    text: 'PAL tiến hành thiết kế giao diện, lập trình các chức năng đã thống nhất và đưa nội dung, hình ảnh lên website.',
+  },
+  {
+    title: 'Kiểm tra và bàn giao',
+    text: 'Website được kiểm tra trước khi bàn giao. PAL hỗ trợ cấu hình tên miền và hướng dẫn khách hàng sử dụng.',
+  },
 ];
 
 const featured = ['hotel-da-lat', 'smart-booking', 'coffee', 'spa']
@@ -54,10 +152,11 @@ export default function Home() {
       <JsonLd data={businessJsonLd} />
       <Hero />
 
-      {/* Dịch vụ */}
+      {/* Loại website */}
       <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
-        <SectionHead eyebrow="Dịch vụ" title="PAL làm những loại website nào?" center>
-          Từ trang giới thiệu đơn giản đến website bán hàng, đặt lịch — chọn đúng loại bạn cần, không thừa tính năng.
+        <SectionHead eyebrow="Dịch vụ" title="PAL thiết kế những loại website nào?" center>
+          Mỗi lĩnh vực kinh doanh có cách giới thiệu sản phẩm và tiếp cận khách hàng khác nhau. PAL nhận thiết kế website cho nhiều ngành
+          nghề, từ giới thiệu doanh nghiệp, bán hàng đến nhà hàng, khách sạn, du lịch và các dịch vụ chuyên biệt.
         </SectionHead>
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((s) => (
@@ -65,62 +164,129 @@ export default function Home() {
               <span className="grid size-12 place-items-center rounded-xl bg-accent-soft text-accent-ink">
                 <s.icon width={24} height={24} />
               </span>
-              <h3 className="mt-5 text-lg font-semibold">{s.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-2">{s.text}</p>
+              <h3 className="mt-5 text-lg leading-snug font-semibold">{s.title}</h3>
+              {s.text.map((t) => (
+                <p key={t} className="mt-2 text-sm leading-relaxed text-ink-2">
+                  {t}
+                </p>
+              ))}
             </li>
           ))}
+          <li className="flex flex-col justify-between rounded-2xl border border-dashed border-accent/50 bg-accent-soft/40 p-6">
+            <div>
+              <h3 className="text-lg leading-snug font-semibold">Ngành nghề khác?</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink-2">
+                Kể PAL nghe bạn kinh doanh gì, PAL tư vấn loại website và chức năng phù hợp.
+              </p>
+            </div>
+            <Link href="/lien-he" className="mt-5 inline-flex items-center gap-2 font-semibold text-accent-ink hover:underline">
+              Nhận tư vấn <ArrowRight width={16} height={16} />
+            </Link>
+          </li>
         </ul>
       </section>
 
       {/* Mẫu nổi bật */}
       <section className="border-y border-line bg-white">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
-          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <SectionHead eyebrow="Mẫu giao diện" title="Xem trước website của bạn trông thế nào">
-              Mỗi mẫu đều có bản demo chạy thật. Khi làm, chữ, màu sắc, logo và hình ảnh sẽ được thay theo thương hiệu của bạn.
-            </SectionHead>
-            <Link href="/mau-giao-dien" className={`${btn.outline} shrink-0`}>
-              Xem các mẫu giao diện tại đây <ArrowRight width={16} height={16} />
-            </Link>
+          <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
+            <div className="lg:col-span-5">
+              <SectionHead eyebrow="Mẫu giao diện" title="Xem mẫu website và trải nghiệm demo trước khi lựa chọn" />
+            </div>
+            <div className="space-y-4 leading-relaxed text-ink-2 lg:col-span-7 lg:pt-8">
+              <p>Nếu chưa có ý tưởng cụ thể về giao diện, bạn có thể tham khảo các mẫu website PAL đang triển khai.</p>
+              <p>
+                PAL liên tục bổ sung các mẫu demo thuộc nhiều lĩnh vực khác nhau. Mỗi mẫu có cách bố trí và phong cách riêng, giúp bạn dễ
+                hình dung website sau khi hoàn thiện.
+              </p>
+              <p>
+                Bạn có thể mở bản demo để xem trực tiếp trên điện thoại hoặc máy tính, từ đó lựa chọn giao diện phù hợp với công việc kinh
+                doanh của mình.
+              </p>
+              <p>Khi triển khai, PAL có thể điều chỉnh logo, màu sắc, hình ảnh, nội dung và các mục trên website theo thương hiệu của bạn.</p>
+              <Link href="/mau-giao-dien" className={`${btn.outline} mt-2`}>
+                Xem tất cả mẫu giao diện <ArrowRight width={16} height={16} />
+              </Link>
+            </div>
           </div>
           <TemplateGrid list={featured} />
         </div>
       </section>
 
-      {/* Lý do chọn */}
+      {/* Thiết kế riêng */}
       <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-5">
-            <SectionHead eyebrow="Vì sao chọn PAL" title="Website làm ra để dùng, không chỉ để có">
-              Một website tốt giúp khách tìm thấy bạn, tin tưởng bạn và liên hệ nhanh. PAL tập trung vào những điều đó.
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-7">
+            <SectionHead eyebrow="Theo yêu cầu" title="Thiết kế website riêng theo yêu cầu">
+              <p>Không phải doanh nghiệp nào cũng tìm được mẫu giao diện phù hợp hoàn toàn với nhu cầu của mình.</p>
+              <p className="mt-4">
+                Nếu bạn muốn có bố cục riêng, phong cách thiết kế khác biệt hoặc cần những chức năng đặc thù, PAL nhận thiết kế giao diện và
+                lập trình website theo yêu cầu.
+              </p>
+              <p className="mt-4">
+                Bạn không bắt buộc phải chọn một mẫu có sẵn. PAL có thể bắt đầu từ ý tưởng của bạn, tìm hiểu cách hoạt động của doanh nghiệp
+                và xây dựng phương án giao diện và chức năng phù hợp.
+              </p>
+              <p className="mt-4">
+                Trước khi triển khai, PAL sẽ trao đổi để hiểu lĩnh vực kinh doanh, mục đích sử dụng và những tính năng bạn cần. Hai bên
+                thống nhất phương án và chi phí trước khi bắt đầu thực hiện.
+              </p>
             </SectionHead>
-            <Link href="/gioi-thieu" className="mt-8 inline-flex items-center gap-2 font-semibold text-accent-ink hover:underline">
-              Tìm hiểu về PAL <ArrowRight width={16} height={16} />
+          </div>
+          <div className="rounded-3xl bg-paper-2/70 p-6 sm:p-8 lg:col-span-5">
+            <ul className="space-y-4">
+              {customPoints.map((p) => (
+                <li key={p} className="flex items-start gap-3">
+                  <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-accent text-white">
+                    <CheckIcon width={14} height={14} strokeWidth={2.6} />
+                  </span>
+                  <span className="font-medium">{p}</span>
+                </li>
+              ))}
+            </ul>
+            <Link href="/lien-he?mau=theo-yeu-cau" className={`${btn.primary} mt-8 w-full`}>
+              Trao đổi ý tưởng với PAL <ArrowRight width={16} height={16} />
             </Link>
           </div>
-          <ul className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
-            {reasons.map((r) => (
-              <li key={r.title} className="rounded-2xl bg-paper-2/70 p-6">
-                <r.icon width={26} height={26} className="text-accent-ink" />
-                <h3 className="mt-4 font-semibold">{r.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{r.text}</p>
-              </li>
-            ))}
-          </ul>
+        </div>
+      </section>
+
+      {/* Lý do chọn */}
+      <section className="border-t border-line bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+          <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
+            <div className="lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
+              <SectionHead eyebrow="Vì sao chọn PAL" title="Vì sao nên chọn PAL Web Agency?">
+                PAL hướng đến việc làm website phù hợp với nhu cầu sử dụng thực tế, thay vì chỉ tập trung vào hình thức giao diện.
+              </SectionHead>
+              <Link href="/gioi-thieu" className="mt-8 inline-flex items-center gap-2 font-semibold text-accent-ink hover:underline">
+                Tìm hiểu về PAL <ArrowRight width={16} height={16} />
+              </Link>
+            </div>
+            <ul className="grid gap-5 sm:grid-cols-2 lg:col-span-8">
+              {reasons.map((r) => (
+                <li key={r.title} className="rounded-2xl bg-paper-2/70 p-6 sm:last:col-span-2">
+                  <r.icon width={26} height={26} className="text-accent-ink" />
+                  <h3 className="mt-4 font-semibold">{r.title}</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{r.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
       {/* Quy trình */}
-      <section className="border-t border-line bg-white">
+      <section className="border-t border-line">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
-          <SectionHead eyebrow="Quy trình" title="4 bước để có website" center>
-            Mọi việc trao đổi qua điện thoại, Zalo — bạn ở tỉnh nào cũng làm được.
+          <SectionHead eyebrow="Quy trình" title="Quy trình thiết kế website tại PAL" center>
+            Việc triển khai website được thực hiện qua các bước rõ ràng để khách hàng dễ theo dõi.
           </SectionHead>
           <ol className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((s, i) => (
-              <li key={s.title} className="relative rounded-2xl border border-line p-6">
-                <span className="grid size-10 place-items-center rounded-full bg-accent text-sm font-semibold text-white">{i + 1}</span>
-                <h3 className="mt-5 font-semibold">{s.title}</h3>
+              <li key={s.title} className="relative rounded-2xl border border-line bg-white p-6">
+                <span className="text-xs font-semibold tracking-[0.14em] text-accent-ink uppercase">Bước {i + 1}</span>
+                <h3 className="mt-2 font-semibold">{s.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{s.text}</p>
               </li>
             ))}
@@ -140,7 +306,43 @@ export default function Home() {
       </section>
 
       <div className="border-t border-line pt-20 lg:pt-28">
-        <CtaBand />
+        <CtaBand
+          title="Cần thiết kế website? Hãy trao đổi với PAL"
+          alwaysCall
+          text={
+            <>
+              <p>
+                Dù bạn đang cần website giới thiệu công ty, website bán hàng, website đặt lịch hay một website được thiết kế và lập trình
+                riêng, PAL đều sẵn sàng trao đổi để tìm hướng triển khai phù hợp.
+              </p>
+              <p className="mt-3">
+                Bạn chỉ cần chia sẻ lĩnh vực kinh doanh, mục đích làm website và những chức năng mong muốn. PAL sẽ tư vấn phương án phù hợp
+                để bạn cân nhắc trước khi bắt đầu.
+              </p>
+            </>
+          }
+        >
+          <dl className="mt-6 grid gap-x-6 gap-y-1 text-sm text-white/90 sm:grid-cols-[auto_1fr]">
+            <dt className="font-semibold text-white">Điện thoại:</dt>
+            <dd>
+              <a href={`tel:${site.phone}`} className="hover:underline">
+                {site.phoneDisplay}
+              </a>
+            </dd>
+            <dt className="font-semibold text-white">Hotline:</dt>
+            <dd>
+              <a href={`tel:${site.phone2}`} className="hover:underline">
+                {site.phone2Display}
+              </a>
+            </dd>
+            <dt className="font-semibold text-white">Email:</dt>
+            <dd>
+              <a href={`mailto:${site.email}`} className="hover:underline">
+                {site.email}
+              </a>
+            </dd>
+          </dl>
+        </CtaBand>
       </div>
     </>
   );
