@@ -75,11 +75,14 @@ export function CtaBand({
   text = 'Kể PAL nghe bạn kinh doanh gì — mình gợi ý mẫu phù hợp và báo giá rõ ràng trước khi bắt tay vào làm.',
   children,
   alwaysCall = false,
+  ctaLabel = 'Nhận tư vấn',
 }: {
   title?: string;
   text?: React.ReactNode;
   children?: React.ReactNode;
   alwaysCall?: boolean;
+  /** Chữ trên nút chính (dẫn tới trang Liên hệ) */
+  ctaLabel?: string;
 } = {}) {
   return (
     <section data-track-area="cta" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:pb-28">
@@ -96,7 +99,7 @@ export function CtaBand({
             href="/lien-he"
             className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-accent-ink transition-colors hover:bg-paper-2"
           >
-            Nhận tư vấn <ArrowRight width={16} height={16} />
+            {ctaLabel} <ArrowRight width={16} height={16} />
           </Link>
           <a
             href={site.zalo}
