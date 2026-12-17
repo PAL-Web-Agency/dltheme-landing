@@ -172,6 +172,13 @@ export const templates: Template[] = [
     color: '#5b4fe0',
   },
   {
+    slug: 'phone-ecom',
+    name: 'Nova Mobile',
+    industry: 'Cửa hàng điện thoại, giới thiệu máy & tư vấn mua',
+    category: 'ban-hang',
+    color: '#0f6e5c',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
