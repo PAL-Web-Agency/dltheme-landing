@@ -193,6 +193,13 @@ export const templates: Template[] = [
     color: '#96b85f',
   },
   {
+    slug: 'nha-dat',
+    name: 'PAL Nhà Đất',
+    industry: 'Bất động sản, mua bán, ký gửi nhà đất',
+    category: 'dich-vu',
+    color: '#d32a4e',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
