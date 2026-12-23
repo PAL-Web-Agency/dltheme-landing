@@ -179,6 +179,20 @@ export const templates: Template[] = [
     color: '#0f6e5c',
   },
   {
+    slug: 'phone-store',
+    name: 'PAL Mobile',
+    industry: 'Mua bán, sửa chữa điện thoại, iPad, laptop',
+    category: 'ban-hang',
+    color: '#ffc709',
+  },
+  {
+    slug: 'homestay',
+    name: 'PAL Homestay',
+    industry: 'Homestay thuê theo giờ, qua đêm, đặt phòng online',
+    category: 'du-lich',
+    color: '#96b85f',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
