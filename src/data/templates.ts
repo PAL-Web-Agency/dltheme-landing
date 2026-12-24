@@ -200,6 +200,13 @@ export const templates: Template[] = [
     color: '#d32a4e',
   },
   {
+    slug: 'studio-anh-cuoi',
+    name: 'PAL Wedding',
+    industry: 'Studio ảnh cưới, cho thuê váy cưới, áo dài',
+    category: 'dich-vu',
+    color: '#3a1230',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
