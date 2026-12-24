@@ -214,6 +214,20 @@ export const templates: Template[] = [
     color: '#1a3adc',
   },
   {
+    slug: 'thue-xe-du-lich',
+    name: 'PAL Car',
+    industry: 'Cho thuê xe tự lái, xe du lịch có tài xế, đặt xe online',
+    category: 'du-lich',
+    color: '#0b4650',
+  },
+  {
+    slug: 'thue-xe',
+    name: 'PAL Rent',
+    industry: 'Cho thuê xe tự lái, giao diện minh họa phong cảnh',
+    category: 'du-lich',
+    color: '#d92b1c',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
