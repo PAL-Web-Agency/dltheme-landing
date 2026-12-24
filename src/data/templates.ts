@@ -207,6 +207,13 @@ export const templates: Template[] = [
     color: '#3a1230',
   },
   {
+    slug: 'gara-oto',
+    name: 'PAL Auto',
+    industry: 'Gara, rửa xe, chăm sóc ô tô, đặt lịch online',
+    category: 'dich-vu',
+    color: '#1a3adc',
+  },
+  {
     slug: 'smart-booking',
     name: 'Smart Booking',
     industry: 'Tiệm nail, salon làm đẹp có đặt lịch',
